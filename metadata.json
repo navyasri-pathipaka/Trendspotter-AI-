@@ -1,0 +1,5 @@
+{
+  "name": "TrendSpotter AI: Influencer Monitor",
+  "description": "An AI-powered dashboard for brand and marketing teams to track what influencers and competitors are posting. It aggregates content and uses AI to spot emerging trends, analyze sentiment, and provide real-time insights across social platforms.",
+  "requestFramePermissions": []
+}
